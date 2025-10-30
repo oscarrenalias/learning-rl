@@ -57,7 +57,7 @@ model = PPO(
     device=device)  # Use GPU (MPS) or CPU
 
 # Train it for 1,000,000 timesteps. Takes 4-5 minutes in my M1 Max MacBook Pro.
-model.learn(total_timesteps=1000000)
+model.learn(total_timesteps=5000000)
 # Save the model
 model_name = "ppo-LunarLander-v3"
 model.save(model_name)
