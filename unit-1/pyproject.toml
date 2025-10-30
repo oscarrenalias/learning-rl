@@ -1,0 +1,12 @@
+[project]
+name = "unit-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gymnasium[box2d]>=1.0.0",
+    "huggingface-sb3>=3.0",
+    "pyvirtualdisplay>=3.0",
+    "stable-baselines3>=2.7.0",
+]
